@@ -95,7 +95,7 @@ Parameters:
 
     {gobackbutton:,"style='border:1px solid red;'","Click to go back to the previous page"}
 
-{format} - Output FormatAvailable in PRO Version
+{format} - Output Format
 
 The link to download the current page catalog records in specified format.
 Parameters:
@@ -122,7 +122,7 @@ Parameters:
 {Itemid} - Menu Itemid
 
 Joomla menu item Itemid
-{server} - Server InfoAvailable in PRO Version
+{server} - Server Info
 
 Returns Sanitized (String) Server Environment value - $_SERVER
 Parameters:
@@ -394,10 +394,10 @@ Parameters:
 
     {tab:Tab 1} First Tab Content {tab:Tab 2} Second Tab content{/tabs}
 
-Set TagsAvailable in PRO Version
+Set Tags
 
 Tags that may set system variables.
-{headtag} - HTML Document Head TagAvailable in PRO Version
+{headtag} - HTML Document Head Tag
 
 Places whatever provided to HTML document head tag.
 Parameters:
@@ -410,7 +410,7 @@ Parameters:
 
     {headtag:"<script src='/components/com_oxfordsms/js/ajax.js' type='text/javascript'></script>"}
 
-{metakeywords} - Set Meta KeywordsAvailable in PRO Version
+{metakeywords} - Set Meta Keywords
 
 A command to place a meta keywords into the head of the page.
 Parameters:
@@ -423,7 +423,7 @@ Parameters:
 
     {metakeywords}
 
-{metadescription} - Set Meta DescriptionAvailable in PRO Version
+{metadescription} - Set Meta Description
 
 A command to place a meta description into the head of the page.
 Parameters:
@@ -440,7 +440,7 @@ Parameters:
 
     {metadescription:"custom tables, the best joomla extension, [producttitle], database"}
 
-{pagetitle} - Set Page TitleAvailable in PRO Version
+{pagetitle} - Set Page Title
 
 A command to set the Page Title.
 Parameters:
@@ -457,10 +457,10 @@ Parameters:
 
     {pagetitle:"JoomlaBoat - Custom Tables"}
 
-ExtraAvailable in PRO Version
+Extra
 
 Extra tags
-{php} - Execute PHPAvailable in PRO Version
+{php} - Execute PHP
 
 Executes PHP script and returns the result.
 Parameters:
@@ -722,7 +722,7 @@ Parameters:
 
     {button:save,"Click here to save the form",,registerButton}
 
-{captcha} - CaptchaAvailable in PRO Version
+{captcha} - Captcha
 
 Provides the use of a captcha plugin (if enabled).
 Record Tags
@@ -810,7 +810,7 @@ Parameters:
 Record
 
 Tags that can be used in Record/Details Layouts also inside HTML Table cells.
-{resolve} - Resolves Hierarchical DataAvailable in PRO Version
+{resolve} - Resolves Hierarchical Data
 
 Code to Textual Representation.
 {_value} - Value
@@ -970,10 +970,10 @@ Parameters:
 
     {toolbar:edit,publish,refresh,delete}
 
-PluginsAvailable in PRO Version
+Plugins
 
 Custom Tables Plugins.
-{customtablescatalog} - Custom Tables CatalogAvailable in PRO Version
+{customtablescatalog} - Custom Tables Catalog
 
 Returns a Custom Table catalog results into. Enable Content Plugins in menu item settings.
 Parameters:
@@ -1015,7 +1015,7 @@ Parameters:
 
     {customtablescatalog=products,productspage,productrecord,2,count>0,,title}
 
-{customtablesrecord} - Custom Tables RecordAvailable in PRO Version
+{customtablesrecord} - Custom Tables Record
 
 Returns Custom Tables single Record by ID. Enable Content Plugins in menu item settings.
 Parameters:
