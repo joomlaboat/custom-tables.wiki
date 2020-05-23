@@ -1,4 +1,4 @@
-General
+# General use layout tags
 
 Tags that can be used in any layout type.
 {currenturl} - Current URL
