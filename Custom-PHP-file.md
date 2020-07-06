@@ -1,6 +1,6 @@
 You can have a custom php file that will have a function to be executed when users save, refresh, publish or unpublish records.
 
-Create a new .php file and save it to in **/components/com_customtables/customphp**
+Create a new .php file and save it into **/components/com_customtables/customphp**
 
 A special named function from this file will be executed.
 
