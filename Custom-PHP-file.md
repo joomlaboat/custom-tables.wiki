@@ -24,7 +24,7 @@ Example:
     }
 
 
-Save it. Upload to you website folder: **/components/com_customtables/customphp**
+Save it. Upload to your website's folder: **/components/com_customtables/customphp**
 
 Then go to the back-end:
 
