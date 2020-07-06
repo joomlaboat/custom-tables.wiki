@@ -10,17 +10,19 @@ The file must contain a function "ESCustom_myfirsttable" where "myfirsttable" is
 
 Example:
 
-`function ESCustom_myfirsttable(&$row, &$row_old){`
 
-    `if(isset($row['id'])){`
-        `$db = JFactory::getDBO();`
+    function ESCustom_myfirsttable(&$row, &$row_old){
 
-        `$query='UPDATE #__customtables_table_exployee SET es_firstname='.$db->quote(strtolower($row['es_firstname'])).' WHERE id='.$row['id'];`
-        `$db->setQuery( $query );`
-        `if (!$db->query())    die( $db->stderr());`
-    `}`
+        if(isset($row['id'])){
+            $db = JFactory::getDBO();
 
-`}`
+            $query='UPDATE #__customtables_table_exployee SET es_firstname='.$db->quote(strtolower($row['es_firstname'])).' WHERE id='.$row['id'];
+            $db->setQuery( $query );
+            if (!$db->query())    die( $db->stderr());
+        }
+
+    }
+
 
 Save it. Upload to you website folder: **/components/com_customtables/customphp**
 
