@@ -1,34 +1,34 @@
-You can have a custom php file that will have a function to be executed when users save, refresh, publish or unpublish a records.
+You can have a custom php file that will have a function to be executed when users save, refresh, publish or unpublish records.
+
+Create a new .php file and save it to in **/components/com_customtables/customphp**
 
 A special named function from this file will be executed.
 
-Create a new .php file and save it to in /components/com_customtables/customphp
+Lets call the file "myfirsttable.php" for example.
 
-Lets call it "myfirsttable.php" for example.
-
-The file must contain a function function "ESCustom_myfirsttable" where "myfirsttable" is the name of the file.
+The file must contain a function "ESCustom_myfirsttable" where "myfirsttable" is the name of the file.
 
 Example:
 
-function ESCustom_myfirsttable(&$row, &$row_old){
+`function ESCustom_myfirsttable(&$row, &$row_old){`
 
-    if(isset($row['id'])){
-        $db = JFactory::getDBO();
+    `if(isset($row['id'])){`
+        `$db = JFactory::getDBO();`
 
-        $query='UPDATE #__customtables_table_exployee SET es_firstname='.$db->quote(strtolower($row['es_firstname'])).' WHERE id='.$row['id'];
-        $db->setQuery( $query );
-        if (!$db->query())    die( $db->stderr());
-    }
+        `$query='UPDATE #__customtables_table_exployee SET es_firstname='.$db->quote(strtolower($row['es_firstname'])).' WHERE id='.$row['id'];`
+        `$db->setQuery( $query );`
+        `if (!$db->query())    die( $db->stderr());`
+    `}`
 
-}
+`}`
 
-Save it.
+Save it. Upload to you website folder: **/components/com_customtables/customphp**
 
 Then go to the back-end:
 
 Components/Custom Tables/Tables
 
-Select you table and click on "Advanced" tab, then select the Custom PHP file.
+Select the table and click on "Advanced" tab, then select the Custom PHP file.
 
 
 ![Select custom php file](https://raw.githubusercontent.com/joomlaboat/custom-tables/master/docs/images/custom_php_file_select.png)
