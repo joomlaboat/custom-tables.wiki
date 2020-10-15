@@ -375,12 +375,19 @@ Simple If statement.
 Parameters:
 
     Statement (string)
-
-    Example: [price]>0
-
-    Example:
-
+   
     {if:[price]!=0 and [count]!=0}  Mr.[name] show this HTML {endif}
+
+    Where [price] is the price field value (formatted)
+
+    If you have checkbox field type the it will look like this
+
+    {if:"[myfield]"="Yes"} Mr.[name] show this HTML {endif}
+
+    or to compare the value:
+
+    {if:[_value:myfield]=1} Mr.[name] show this HTML {endif} 
+
 
 {tab} - Tabs
 
