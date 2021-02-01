@@ -1,9 +1,9 @@
 Add menu type: "Custom Tables - Catalog"
 
 Click on Filter tab
-and the parameter "Search Parameter", set it to "USER=200042", where "user" is the name field in your custom table where user ID is stored.
+and the parameter "Search Parameter", set it to "USER={currentuserid}", where "user" is the name field in your custom table where user ID is stored.
 
-200042 will be replaced by the current user id automatically.
+{currentuserid} will be replaced by the current user id automatically.
 
 This is equal to MySQL query example:
 
