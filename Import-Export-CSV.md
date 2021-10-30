@@ -4,10 +4,15 @@ CSV File header will be compared to table field names to import the data to corr
 
 If no match found or the first line of the CSV file is not a header with field names then the field order will be used.
 
-After the data import complete the web page will be reload automatically.
+After the data import complete the web page will be reloaded automatically.
 
  
 
-To export table to CSV add "{format:csv}" tag. It will render a CSV icon with the link to download CSV file that contains same tables and same fields as the page you have CSV icon on.
+To export table to CSV add "{format:csv}" tag. It will render a CSV icon (button) with the link to download CSV file that contains same table and same fields as the page you have CSV icon on.
 
-Another option is to create a separate layout to import the data as CSV, to render the page content as CSV. The Page content can be rendered as CSV, JSON or XML for export purposes, or to behave as an API server.
+Another option is to create a separate layout to import the data to CSV, to render the page content as CSV.
+
+Also adding &frmt=csv to the page url will force Custom Tables to convert the output to CSV
+
+There are other formats available: csv, json, xml
+
