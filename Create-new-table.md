@@ -28,23 +28,41 @@ Fill the form. "Unique Table Name" is how the table will be identified in the sy
 If you have multilingual website then more "Table Title" fields will appear - one per each language.
 Category is to organize tables.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/3.png)
+
 Description. Add some table description - it can be visible to front-end user if set so.
 
 When done - click Save.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/4.png)
+
 Now we have empty table. Click on Fields (0) link to manage Table Fields.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/5.png)
 
 Click on [New] button to create new field. Fill up the form and click Save.
 
-Now create "fullname" field. Fill the form. Save it and create more fields.
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/6.png)
+
+Create "fullname" field. Fill the form. Save it and create more fields.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/7.png)
 
 Create "email" field.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/8.png)
+
 Create "date" field.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/9.png)
 
 Set additional options if needed.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/10.png)
+
 We have 3 fields.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/11.png)
 
 Introduction to output Layouts.
 
@@ -54,41 +72,67 @@ Example: [table:title] - That would be replaced with current table title - "Appo
 
 Lets move on and create our first Layout.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/12.png)
+
 Click on [New] button to create new Layout.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/13.png)
 
 Enter Layout name "SubmitAppointments", that must be unique as it will be used as identifier to find the Layout.
 Select Type: Type on what kind of page it will be used. We need a layout for Submit Form page so select "Edit Form" type.
 Select table to attache the layout to.
 Now you may use "Layout Auto Creator" too to generate the layout based on the type and fields Custom Table has.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/14.png)
+
 You may edit generated layout and delete or add more features (Tags)
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/15.png)
 
 Most of the Tags have their parameters. Example: Tag [table:param] has parameters "title" and "description" so appropriate value will be returned as set in parameters.
 
 Simply double-click on a Tag to see what parameters it has.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/16.png)
+
 Tag "buttons" renders form submit button bar.
 
 When you finish editing the Layout - Save it.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/17.png)
 
 We have Edit Form Layout. Now we need a Catalog Layout - Catalog Layout is a form of table data output to show submitted records.
 Click on [New] to create new Layout, enter Layout Name "ListOfLayouts" for example.
 Select Type - "Simple Catalog". This type of layout allows to render HTML Table output using {catalogtable:} tag.
 Click on "Layout Auto Creator" too to generate the Simple Catalog layout.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/18.png)
+
 Click on Field Tags, [date] for example to adjust output format.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/19.png)
 
 Or {batchtoolbar} or {toolbar} to set what kind of buttons you want to have there. When you finish - Click Save.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/20.png)
+
 Also Create Email Layout - It will be send to an email provided in Menu Item (Will be explained later) after form submission.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/21.png)
 
 Now lets setup the front-end. We will use Menu Items to create front-end pages.
 First create a new Menu Item, enter the Menu Title.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/22.png)
+
 Select Menu Item Type. We need Custom Tables - Add New Item (This is submit Form page)
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/23.png)
 
 Go to Settings, Select Table and set "Who may add content" to Public - to let unregistered users submit the form.
 The rest set to Administrator or Super Administrator.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/24.png)
 
 Set "Guests Can Add New Records" to "Guests Can Add New Records"
 Select Edit Layout
@@ -96,7 +140,11 @@ Set "Send Email when record" to "Added"
 To "On Record Add Send Email to" type the email address where do you want an email will be sent to.
 Also Select Email Layout. Save it.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/25.png)
+
 Now it's time to see how it looks in-front end. Open in front-end the menu item you just created. It should look like this:
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/26.png)
 
 You will receive an email after submitting this form.
 
@@ -104,13 +152,23 @@ Try to change/add various parameters Layout to familiarize yourself.
 
 To view submitted records we have "ListOfAppontments" layout. Create a menu item with Custom Tables/Catalog type to have it in front-end.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/27.png)
+
 Select table and layout. Select who may add/edit content
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/28.png)
 
 Select edit layout to be able to edit records.
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/29.png)
+
 Set who may view this Menu Item
 
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/30.png)
+
 This is what you will have in a front-end of your website:
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/31.png)
 
 By default new table comes with just two fields: [id] (int(10)) where unique record ID stored, and [published] (tinyint(1)) which will mark a record as published/visible (1) or unpublished/hidden (0).
 These two fields cannot be changed or deleted.
