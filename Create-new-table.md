@@ -6,10 +6,12 @@ Lets create an example Custom Table "Appointments" with 3 fields: Full Name, Ema
 
 # Examples:
 **A form:**
+
 ![](https://joomlaboat.com/images/components/ct/demo_screenshots/26.png)
 
 **Catalog Page:**
-https://joomlaboat.com/images/components/ct/demo_screenshots/31.png
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/31.png)
 
 # Step by step guide
 
@@ -18,6 +20,8 @@ First to Create New Custom Table, go to Components / Custom Tables. Click on Tab
 ![](https://joomlaboat.com/images/components/ct/demo_screenshots/1.png)
 
 Then click on [New] button.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/2.png)
 
 Fill the form. "Unique Table Name" is how the table will be identified in the system.
 "Table Title" is translatable name of the table that would be visible to front-end users, if set so.
