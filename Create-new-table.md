@@ -4,12 +4,18 @@ Example:
 
 Lets create an example Custom Table "Appointments" with 3 fields: Full Name, Email and Date. We will also have Submit Form and Catalog View page.
 
-#Submit Form:
+# Examples:
+**A form:**
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/26.png)
 
-Catalog Page:
-Step by step guide:
+**Catalog Page:**
+https://joomlaboat.com/images/components/ct/demo_screenshots/31.png
+
+# Step by step guide
 
 First to Create New Custom Table, go to Components / Custom Tables. Click on Tables section icon.
+
+![](https://joomlaboat.com/images/components/ct/demo_screenshots/1.png)
 
 Then click on [New] button.
 
