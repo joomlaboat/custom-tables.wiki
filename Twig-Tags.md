@@ -38,5 +38,12 @@ Twig:
 
 Backward compatibility example (here we tell twig what parameter to read from the query):
 
-`{{ url.getInt({currenturl:string,paramname}) }}`
+url: http://localhost/?paramname=b&b=5
 
+`{{ url.getInt("{currenturl:string,paramname}") }}`
+
+The value of parameter "b" will be returned.
+
+Just to read value of parameter "b" using twig tag:
+
+`{{ url.getInt("b") }}`
