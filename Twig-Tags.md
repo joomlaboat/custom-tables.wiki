@@ -67,17 +67,28 @@ Just to read value of parameter "b" using twig tag:
 Original:
 
 `{gobackbutton:Icon Image,Attributes,Label,Custom Redirect Link}`
-Icon Image
-Option
-Label
-Custom Redirect Link
 
 Twig:
 
-`{{ html.goback }}`
+`{{ html.goback | raw }}`
 
 or
 
-`{{ html.goback(|"Label"|,|"Icon Image"|,|"Attributes"|,|"Custom Redirect Link"|) }}`
+`{{ html.goback(|"Label"|,|"Icon Image"|,|"Attributes"|,|"Custom Redirect Link"|) | raw }}`
 
 all parameters are optional.
+
+
+Original:
+
+`{print}`
+
+Twig:
+
+`{{ html.print | raw }}`
+
+or
+
+`{{ html.print(|"class name"|) | raw }}`
+
+parameters are optional.
