@@ -47,3 +47,24 @@ The value of parameter "b" will be returned.
 Just to read value of parameter "b" using twig tag:
 
 `{{ url.getInt("b") }}`
+
+
+# HTML
+
+Original:
+
+`{gobackbutton:Icon Image,Attributes,Label,Custom Redirect Link}`
+Icon Image
+Option
+Label
+Custom Redirect Link
+
+Twig:
+
+`{{ html.goback }}`
+
+or
+
+`{{ html.goback(|"Label"|,|"Icon Image"|,|"Attributes"|,|"Custom Redirect Link"|) }}`
+
+all parameters are optional.
