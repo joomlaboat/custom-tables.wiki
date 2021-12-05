@@ -136,6 +136,8 @@ Twig:
 
 `{{ document.setMetaKeywords("MetaKeywords") }}`
 
+## Meta Description
+
 Original:
 
 `{metadescription:Description}`
@@ -144,6 +146,7 @@ Twig:
 
 `{{ document.setMetaDescription("description") }}`
 
+## Page Title
 
 Original:
 
@@ -153,6 +156,7 @@ Twig:
 
 `{{ document.setPageTitle("Page Title") }}`
 
+## Head script
 
 Original:
 
@@ -161,6 +165,8 @@ Original:
 Twig:
 
 `{{ document.setHeadTag("Head Tag Or Script") }}`
+
+## Include Layout
 
 Original:
 
