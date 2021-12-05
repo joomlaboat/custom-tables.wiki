@@ -6,6 +6,7 @@ Original tags will be preserved - complete backward compatibility, you can use b
 
 # FIELDS
 
+## Tab
 Original:
 
 Returns list of table fields in JSON format, the list includes: field name, field title, type and parameters
