@@ -92,3 +92,47 @@ or
 `{{ html.print(|"class name"|) | raw }}`
 
 parameter is optional.
+
+# DOCUMENT
+
+Original:
+
+`{metakeywords:MetaKeywords}`
+
+Twig:
+
+`{{ document.setMetaKeywords("MetaKeywords") }}`
+
+Original:
+
+`{metadescription:Description}`
+
+Twig:
+
+`{{ document.setMetaDescription("description") }}`
+
+
+Original:
+
+`{pagetitle:Page Title}`
+
+Twig:
+
+`{{ document.setPageTitle("Page Title") }}`
+
+
+Original:
+
+`{headtag:Head Tag Or Script}`
+
+Twig:
+
+`{{ document.setHeadTag("Head Tag Or Script") }}`
+
+Original:
+
+`{layout:Layout Name}`
+
+Twig:
+
+`{{ document.layout("Layout Name") }}`
