@@ -4,6 +4,19 @@ Custom Tables is moving towards Twig
 
 Original tags will be preserved - complete backward compatibility, you can use both type of tags, just keep in mind that original tags are processed before twig tags.
 
+# FIELDS
+
+Original:
+
+Return list of table fields in JSON format, the list includes: field name, field title, type and parameters
+
+`{table:field}`
+
+Twig:
+
+`{{ fields.json }}`
+
+
 # URL
 
 Original:
