@@ -1,7 +1,32 @@
 Original Custom Tables tag to Twig
 
 Original:
-`{currenturl:_Type_,_Param_}`
+
+`{currenturl:Type,Param}`
+
 Twig:
-`{{ url.getint("_Param_",|default value|) }}`
+
+`{{ url.link }}`
+
+`{{ url.getInt("Param",|default value|) }}`
+
+`{{ url.getString("Param",|default value|) }}`
+
+`{{ url.getUInt("Param",|default value|) }}`
+
+`{{ url.getFloat("Param",|default value|) }}`
+
+`{{ url.getWord("Param",|default value|) }}`
+
+`{{ url.getCmd("Param",|default value|) }}`
+
+`{{ url.getStringAndEncode("Param",|default value|) }}`
+
+`{{ url.getStringAndDecode("Param",|default value|) }}`
+
+`{{ url.Itemid }}`
+
+`{{ url.base64 }}`
+
+`{{ url.set("Param","Value") }}`
 
