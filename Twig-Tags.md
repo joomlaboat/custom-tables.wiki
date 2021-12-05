@@ -8,7 +8,7 @@ Original tags will be preserved - complete backward compatibility, you can use b
 
 Original:
 
-Return list of table fields in JSON format, the list includes: field name, field title, type and parameters
+Returns list of table fields in JSON format, the list includes: field name, field title, type and parameters
 
 `{table:field}`
 
