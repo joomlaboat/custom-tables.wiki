@@ -91,4 +91,4 @@ or
 
 `{{ html.print(|"class name"|) | raw }}`
 
-parameters are optional.
+parameter is optional.
