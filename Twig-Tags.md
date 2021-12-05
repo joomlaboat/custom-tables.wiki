@@ -6,7 +6,8 @@ Original tags will be preserved - complete backward compatibility, you can use b
 
 # FIELDS
 
-## Tab
+## List of fields in JSON format
+
 Original:
 
 Returns list of table fields in JSON format, the list includes: field name, field title, type and parameters
@@ -19,6 +20,8 @@ Twig:
 
 
 # URL
+
+## Current URL
 
 Original:
 
@@ -62,6 +65,8 @@ Just to read value of parameter "b" using twig tag:
 
 `{{ url.getInt("b") }}`
 
+## Server variables
+
 Original:
 
 `{server:Param}`
@@ -75,6 +80,8 @@ Example:
 `{{ url.server("REMOTE_ADDR") }}` - this will return user IP address
 
 # HTML
+
+## Link to previous page (go back to catalog)
 
 Original:
 
@@ -91,6 +98,8 @@ or
 all parameters are optional.
 
 
+## Print button (link)
+
 Original:
 
 `{print}`
@@ -105,6 +114,7 @@ or
 
 parameter is optional.
 
+## Format button (link to formatted page: csv,json and xml)
 
 Original:
 
@@ -115,6 +125,8 @@ Twig:
 `{{ html.format("format","link_type","image",image_size,"alias","csv_separator_character"}`
 
 # DOCUMENT
+
+## Meta Keywords
 
 Original:
 
