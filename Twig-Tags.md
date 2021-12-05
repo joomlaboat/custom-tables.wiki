@@ -1,4 +1,8 @@
-Original Custom Tables tag to comparison Twig
+# Original Custom Tables tag to Twig tag
+
+Custom Tables is moving towards Twig
+
+Original tags will be preserved - complete backward compatibility, you can use both type of tags, just keep in mind that original tags are processed before twig tags.
 
 # URL
 
@@ -31,4 +35,8 @@ Twig:
 `{{ url.base64 }}`
 
 `{{ url.set("Param","Value") }}`
+
+Backward compatibility example (here we tell twig what parameter to read from the query):
+
+{{ url.getInt({currenturl:string,paramname}) }}
 
