@@ -1,6 +1,7 @@
 Original Custom Tables tag to Twig
 
 Original:
-{currenturl:Params}
+`{currenturl:Params}`
 Twig:
-{{ url._Param_ }}
+`{{ url.getint("_Param_",|default value|) }}`
+
