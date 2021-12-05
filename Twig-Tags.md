@@ -104,6 +104,15 @@ or
 
 parameter is optional.
 
+
+Original:
+
+`{format:format,link_type,image,image_size,alias}`
+
+Twig:
+
+`{{ html.format("format","link_type","image",image_size,"alias","csv_separator_character"}`
+
 # DOCUMENT
 
 Original:
