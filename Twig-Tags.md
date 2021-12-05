@@ -61,6 +61,17 @@ Just to read value of parameter "b" using twig tag:
 
 `{{ url.getInt("b") }}`
 
+Original:
+
+`{server:Param}`
+
+Twig:
+
+`{{ url.server("Param") }}`
+
+Example:
+
+`{{ url.server("REMOTE_ADDR") }}` - this will return user IP address
 
 # HTML
 
