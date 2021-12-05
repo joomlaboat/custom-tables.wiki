@@ -6,6 +6,13 @@ Original tags will be preserved - complete backward compatibility, you can use b
 
 # FIELDS
 
+## Number of fields
+
+Twig:
+
+`{{ fields.length }}`
+
+
 ## List of fields in JSON format
 
 Original:
