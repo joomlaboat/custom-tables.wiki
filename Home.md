@@ -1,1 +1,35 @@
-Welcome to the custom-tables wiki!
+# Welcome to the custom-tables wiki!
+
+Custom Tables for Joomla is an extension that allows you to add custom database tables, fields and layouts.
+
+It has different layouts (templates): catalogs, edit form or details page etc. And it fully support modern template language Twig.
+
+It has 40 Field Types like Integer, Decimal, Text String, Date, Time, Email, Color, Image, File, Table Join, User, Language, etc. Edit Form Input boxes depend on the field type, Date field type will show a calendar, Color - Color Picker, Image - Image Uploader, etc.
+
+Tables can be connected using Table Join field type (LEFT JOIN).
+
+Layout Editor with Twig language has an Auto-Create button that will create a new layout based on the list of fields the table has.
+
+Tables are stored in MySQL, Maria or Postgree databases, all queries and field values are sanitized.
+
+# How it works
+
+![](https://joomlaboat.com/administrator/components/com_customtables/assets/images/icons/listoftables.png) Create a table and fields
+
+![](https://joomlaboat.com/administrator/components/com_customtables/assets/images/icons/listoflayouts.png)
+Create Edit and Catalog Layouts to show table content on the front-end.
+
+The layout is a template language for HTML code with special tags to output data from the table records.
+
+When rendering catalog records, the tag will be replaced with the field value.
+
+Example you have a field "producttitle", to output it's value type this:
+
+	<p>[producttitle]</p>
+
+Where `<p></p>` is a normal HTML paragraph tag. and `[producttitle]` will be replaced with the field value.
+
+![](https://joomlaboat.com/administrator/components/com_customtables/assets/images/icons/menu.png) Create Custom Table Catalog menu item, select table, catalog layout, edit form layout and configure other settings such as access level, etc.
+
+Ready.
+
