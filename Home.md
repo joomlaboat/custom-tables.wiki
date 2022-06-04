@@ -14,10 +14,15 @@ Tables are stored in MySQL, Maria or Postgree databases, all queries and field v
 
 # How it works
 
-![](https://joomlaboat.com/images/components/ct/listoftables.png) Create a table and fields
+Create a table and fields
 
-![]((https://joomlaboat.com/images/components/ct/listoflayouts.png)
-Create Edit and Catalog Layouts to show table content on the front-end.
+![](https://joomlaboat.com/images/components/ct/listoftables.png)
+![](https://joomlaboat.com/images/components/ct/listoffields.png)
+
+Create Edit Form and Catalog Layouts to show table content on the front-end.
+
+![](https://joomlaboat.com/images/components/ct/listoflayouts.png)
+
 
 The layout is a template language for HTML code with special tags to output data from the table records.
 
@@ -29,7 +34,7 @@ Example you have a field "producttitle", to output it's value type this:
 
 Where `<p></p>` is the HTML paragraph tag. and `{{ producttitle }}` is the Twig tag that will return the field "producttitle" value.
 
-![](https://joomlaboat.com/administrator/components/com_customtables/assets/images/icons/menu.png) Create Custom Table Catalog menu item, select table, catalog layout, edit form layout and configure other settings such as access level, etc.
+![](https://joomlaboat.com/images/components/menu.png) Create Custom Table Catalog menu item, select table, catalog layout, edit form layout and configure other settings such as access level, etc.
 
 Ready.
 
