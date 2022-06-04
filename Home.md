@@ -39,3 +39,5 @@ Where `<p></p>` is the HTML paragraph tag. and `{{ producttitle }}` is the Twig 
 
 Ready.
 
+![](https://joomlaboat.com/images/components/ct/appointments.png)
+
