@@ -22,6 +22,7 @@ Create a table and fields
 Create Edit Form and Catalog Layouts to show table content on the front-end.
 
 ![](https://joomlaboat.com/images/components/ct/listoflayouts.png)
+![](https://joomlaboat.com/images/components/ct/layout.png)
 
 
 The layout is a template language for HTML code with special tags to output data from the table records.
