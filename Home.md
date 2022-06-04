@@ -25,7 +25,7 @@ When rendering catalog records, the tag will be replaced with the field value.
 
 Example you have a field "producttitle", to output it's value type this:
 
-	<p>{{ producttitle }}</p>
+`<p>{{ producttitle }}</p>`
 
 Where `<p></p>` is the HTML paragraph tag. and `{{ producttitle }}` is the Twig tag that will return the field "producttitle" value.
 
