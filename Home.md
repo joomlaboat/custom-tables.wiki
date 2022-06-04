@@ -16,7 +16,7 @@ Tables are stored in MySQL, Maria or Postgree databases, all queries and field v
 
 ![](https://joomlaboat.com/images/components/ct/listoftables.png) Create a table and fields
 
-![](https://joomlaboat.com/administrator/components/com_customtables/assets/images/icons/listoflayouts.png)
+![]((https://joomlaboat.com/images/components/ct/listoflayouts.png)
 Create Edit and Catalog Layouts to show table content on the front-end.
 
 The layout is a template language for HTML code with special tags to output data from the table records.
