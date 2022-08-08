@@ -41,3 +41,4 @@ Ready.
 
 ![](https://joomlaboat.com/images/components/ct/appointments.png)
 
+When creating a new Custom Table, it is important to, first of all, get the schema right. This won't be difficult to change afterwards. The schema is like the blueprint for the table. We need to define each field (column) along with its parameters.
