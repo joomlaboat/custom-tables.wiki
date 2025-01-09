@@ -1,3 +1,5 @@
+[Moved to https://ct4.us/docs/](https://ct4.us/docs/)
+
 # Welcome to the Custom Tables Wiki
 
 Custom Tables for Joomla is an extension that allows you to add custom database tables, fields and layouts.
